@@ -1,0 +1,11 @@
+Search for order ID 103:
+
+Found ID: 103, Amount: ₹1200.00
+
+Orders with amount above ₹1000:
+
+ID: 101, Amt: ₹1500.00
+
+ID: 103, Amt: ₹1200.00
+
+ID: 95, Amt: ₹2500.00
